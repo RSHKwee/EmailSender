@@ -23,7 +23,12 @@
 	    <artifactId>library</artifactId>
 	    <version>${revision}</version>
 	  </dependency>
-	  
+	  <dependency>
+        <groupId>kwee</groupId>
+        <artifactId>testutils</artifactId>
+        <version>${revision}</version>
+        <scope>test</scope>
+      </dependency>  
       <!-- Jakarta Mail API -->
       <dependency>
         <groupId>com.sun.mail</groupId>
